@@ -9,6 +9,8 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-04
+
 ### Changed
 
 - `parking_lot` is now optional, enabled only by the service features that use it, so a build with no services enabled no longer compiles it.
