@@ -9,6 +9,16 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+### Changed
+
+- `parking_lot` is now optional, enabled only by the service features that use it, so a build with no services enabled no longer compiles it.
+- Raised the MSRV to Rust 1.100 (`rust-version = "1.100"`); the CI MSRV job now checks on 1.100.0.
+
+### Removed
+
+- Dropped unused dependencies: `async-trait`, `aws-sdk-ecr`, `aws-sdk-ecs`, `aws-sdk-elasticache`, `aws-sdk-eventbridge`, `aws-sdk-rds`.
+- **Breaking:** removed the no-op features `eventbridge`, `ecs`, `ecr`, `rds` and `elasticache` (they enabled an SDK client the crate never used; also dropped from `messaging`, `compute` and `all`).
+
 ## [0.2.3] - 2026-10-29
 
 ### Changed
