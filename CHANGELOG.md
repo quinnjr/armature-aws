@@ -9,6 +9,8 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-04
+
 ### Changed
 
 - AWS SDK moved to aws-config 1.13 (aws-sdk-s3 1.163, -dynamodb 1.141, -sqs 1.123, -sns 1.125, -sesv2 1.150, -lambda 1.163, -secretsmanager 1.130, -ssm 1.140, -cloudwatch 1.146, -kinesis 1.134, -cognitoidentityprovider 1.153, -kms 1.134, -sts 1.130; aws-types 1.7, aws-credential-types 1.3.1); the `aws-smithy-types` `<1.7` cap is gone, so the AWS stack resolves aws-smithy-types 1.9 / aws-smithy-runtime 1.16 / aws-sigv4 1.6. This removes `pin-utils` (RUSTSEC-2026-0441) and the AWS path to `crypto-bigint` 0.5 (RUSTSEC-2026-0387) from the dependency graph. The re-exported `aws_types` and `aws_credential_types` now point at aws-types 1.7 / aws-credential-types 1.3.1.
